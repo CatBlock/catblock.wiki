@@ -1,0 +1,4 @@
+As of now, we have CatBlock for Chrome extension (manifest v2) in root of this repo and in /catblock.safariextension folder already the merged code. However, "CatBlock for Chrome" code in catblock.safariextension/catblock folder is Manifest v1 compliant, so this code cannot be loaded in newest versions of Chrome.
+
+Plan of merging the code:
+We've decided, that any Chrome change can be made just in the root of this repo and when we'd want to merge the code, simply copy every file from root of the repo except LICENSE file, Readme.md file into catblock.safariextension/catblock folder. Then we'll need to move everything from catblock.safariextension folder into root of the repo, so we'd have "CatBlock for Safari" code in root and "CatBlock for Chrome" in /catblock folder.
