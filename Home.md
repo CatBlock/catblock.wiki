@@ -1,4 +1,4 @@
-[![Download CatBlock](https://img.shields.io/sourceforge/dm/catblock.svg)](https://sourceforge.net/projects/catblock/files/1.1.0%20-%20IT%20WORKS/)
+[![Download CatBlock](https://img.shields.io/sourceforge/dm/catblock.svg)](https://sourceforge.net/projects/catblock/files/1.1/)
 
 Welcome to the CatBlock wiki!
 
