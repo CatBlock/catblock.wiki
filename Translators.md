@@ -12,10 +12,13 @@ Sure! Just contact the translation lead listed in the list below. They will be a
 
 To contact them, just click the link to their profile above, and click the "Contact" button on the left, under their profile photo. (Feel free to do so in the language you share)
 
-If they haven't responded within 2 weeks, then [contact Kieran](http://translate.catblock.tk/mail/compose/crazyskeggy), who manages the entire CatBlock project (in English please), and he'll see if there's anything he can do.
+If they haven't responded within 2 weeks, then [contact Kieran][contact-owner], who manages the entire CatBlock project (in English please), and he'll see if there's anything he can do.
 
+### My Language is not in the list. Can I still translate?? ##
+Sure! Just [contact Kieran][contact-owner], the project manager, in English, and he'll set up your language.
 
 [crowdin]: http://translate.catblock.tk
+[contact-owner]: http://translate.catblock.tk/mail/compose/crazyskeggy
 <!-- Lead Translators -->
 [nl-lead]: https://crowdin.com/profile/Jeremyboy222
 [sk-lead]: https://crowdin.com/profile/tomasko126
