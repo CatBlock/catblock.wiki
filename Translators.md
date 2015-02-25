@@ -9,6 +9,7 @@ Sure! Just contact the translation lead listed in the list below. They will be a
 |--------|----------------|
 |Dutch   |[Jeremyboy222][nl-lead]|
 |Slovak  |[tomasko126][sk-lead]|
+|Russian |[Defolter][ru-lead]|
 
 To contact them, just click the link to their profile above, and click the "Contact" button on the left, under their profile photo. (Feel free to do so in the language you share)
 
@@ -22,3 +23,4 @@ Sure! Just [contact Kieran][contact-owner], the project manager, in English, and
 <!-- Lead Translators -->
 [nl-lead]: https://crowdin.com/profile/Jeremyboy222
 [sk-lead]: https://crowdin.com/profile/tomasko126
+[ru-lead]: https://crowdin.com/profile/Defolter
