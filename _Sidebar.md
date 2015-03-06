@@ -1,0 +1,8 @@
+Do you want to:
+
+* [[Help translate CatBlock?|Translators]]
+* [Download CatBlock?](http://catblock.tk)
+* [See the latest updates?](http://catblock.tk/blog)
+* [See what we're doing?](https://trello.com/b/dNbH3iW8/catblock)
+* [Report a bug?](http://support.catblock.tk)
+* [Report
