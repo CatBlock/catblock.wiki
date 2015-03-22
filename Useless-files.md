@@ -1,0 +1,1 @@
+Before publishing CatBlock to CWS/OWS/SWS, we don't need to include /tools & /filters folders into .zip folder.
