@@ -1,5 +1,3 @@
-[![Download CatBlock](https://img.shields.io/sourceforge/dm/catblock.svg)](https://sourceforge.net/projects/catblock/files/1.1/)
-
 Welcome to the CatBlock wiki!
 
 In the future, we will use this wiki to provide documentation of the code and the workflow of the project.  
