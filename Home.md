@@ -1,8 +1,6 @@
 Welcome to the CatBlock wiki!
 
-In the future, we will use this wiki to provide documentation of the code and the workflow of the project.  
-While we work on getting the code cleaned up and sorted out, we will leave the wiki alone.  
-We hope to update this soon!
+Please use the links in the sidebar on the right to find your way around the wiki!
 
 Kieran and Tomáš  
 CatBlock lead maintainers
