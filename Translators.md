@@ -8,8 +8,8 @@ Sure! Just contact the translation lead listed in the list below. They will be a
 |Language|Translation lead|
 |--------|----------------|
 |Dutch   |[Jeremyboy222][nl-lead]|
-|Slovak  |[tomasko126][sk-lead]|
 |Russian |[Defolter][ru-lead]|
+|Slovak  |[tomasko126][sk-lead]|
 
 To contact them, just click the link to their profile above, and click the "Contact" button on the left, under their profile photo. (Feel free to do so in the language you share)
 
