@@ -1,1 +1,1 @@
-Looking for the changelog? Please see the repository's [Releases page](/CatBlock/catblock/releases).
+Looking for the changelog? Please see the repository's [Releases page](/CatBlock/catblock/releases) or click the link at the bottom of CatBlock button > Options > Support.
