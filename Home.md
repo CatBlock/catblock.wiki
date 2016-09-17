@@ -1,6 +1,8 @@
 Welcome to the CatBlock wiki!
 
-Please use the links in the sidebar on the right to find your way around the wiki!
+Here you will find links to technical information about the project, such as the [[History]] of the project, getting information on how you can help [[Translate|Translators]] CatBlock into your language and instructions on how to [[build CatBlock from its source code|Building the extension]].
+
+If you're looking for help on using CatBlock, you might prefer to check out our [Knowledge base](http://support.catblock.tk/kb) or ask for help on our public [support forum](http://support.catblock.tk).
 
 Kieran and Tomáš  
 CatBlock lead maintainers
