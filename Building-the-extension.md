@@ -1,3 +1,6 @@
+## This wiki page depends on PR #76, which still hasn't been merged into the main code yet!
+## Therefore, if you want to load CatBlock as an unpacked extension, check out the instructions in README.md file.
+
 ## Building the extension/creating a development environment
 
 We've created an automated script called `make_release.py`, which you can find in the `/tools` directory of the source code. This script can make a final build of CatBlock, like you'd find on the addon stores or the [Releases](https://github.com/CatBlock/catblock/releases) page; or it can make an unpacked environment for testing code, with any unneeded Git cruft removed.
