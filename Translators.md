@@ -1,4 +1,4 @@
-[![Crowdin](https://d322cqt584bo4o.cloudfront.net/catblock/localized.png)](http://translate.catblock.tk/project/catblock)
+[![Crowdin](https://d322cqt584bo4o.cloudfront.net/catblock/localized.png)](https://translate.getcatblock.com/)
 ## How can I help translate CatBlock into my language? ##
 We use [CrowdIn][crowdin] to manage our translations. Sign up and you can join the CatBlock project. Once you've signed up, you can start translating straight away!
 
@@ -18,8 +18,8 @@ If they haven't responded within 2 weeks, then [contact Kieran][contact-owner], 
 ### My Language is not in the list. Can I still translate?? ##
 Sure! Just [contact Kieran][contact-owner], the project manager, in English, and he'll set up your language.
 
-[crowdin]: http://translate.catblock.tk
-[contact-owner]: http://translate.catblock.tk/mail/compose/crazyskeggy
+[crowdin]: http://translate.getcatblock.com
+[contact-owner]: http://translate.getcatblock.com/mail/compose/crazyskeggy
 <!-- Lead Translators -->
 [nl-lead]: https://crowdin.com/profile/Jeremyboy222
 [sk-lead]: https://crowdin.com/profile/tomasko126
