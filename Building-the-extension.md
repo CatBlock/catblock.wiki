@@ -30,7 +30,7 @@ This script accepts 3 arguments:
 - `-b`, `-browser` (required)
   * Specifies which browser you want built. Can be one of `chrome`, `firefox`, `opera` or `edge`
 
-- `-ext`, `-extension` (optional)
+- `-ext`, `-extension` (optional, when -devenv is included; otherwise required)
   * Specifies that we want a packed extension to be generated. Can be one of `browser` or `zip`
   * NOTE: CatBlock for Edge is always generated as a ZIP, since a tool for converting extensions to the .appx format is not publicly available (yet).
 
