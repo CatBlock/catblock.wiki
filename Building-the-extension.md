@@ -20,7 +20,7 @@ Lets assume we're still using Chrome, and want to test a branch we've been asked
 
 As before, we'll have our terminal in the root of the repository, and we'll run this command:
 
-`python3 tools/make_release.py -b chrome -devenv yes`
+`python3 tools/make_release.py -b chrome -devenv`
 
 The development environment will be created as a folder with name `catblock_chrome` in the root of the project directory.
 
@@ -35,8 +35,10 @@ This script accepts 3 arguments:
   * NOTE: CatBlock for Edge is always generated as a ZIP, since a tool for converting extensions to the .appx format is not publicly available (yet).
 
 - `-devenv` (optional)
-   * Specifies that a development environment should be created. Can be one of `yes` or `no`.
+   * When included, development environment will be created
 
+- `--updatelangs` (optional)
+   * When included, script will attempt to update all language files
 
 ## Sideloading CatBlock
 We strongly recommend, that you install CatBlock from [official extensions stores](https://github.com/CatBlock/catblock#installation) but feel free to sideload CatBlock and see, how it works!
