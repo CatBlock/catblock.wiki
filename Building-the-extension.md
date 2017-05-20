@@ -27,10 +27,10 @@ The development environment will be created as a folder with name `catblock_chro
 ### Arguments
 This script accepts 3 arguments:
 
-- `-b`, `-browser` (required)
+- `-b`, `--browser` (required)
   * Specifies which browser you want built. Can be one of `chrome`, `firefox`, `opera` or `edge`
 
-- `-ext`, `-extension` (optional, when -devenv is included; otherwise required)
+- `-ext`, `--extension` (optional, when -devenv is included; otherwise required)
   * Specifies that we want a packed extension to be generated. Can be one of `browser` or `zip`
   * NOTE: CatBlock for Edge is always generated as a ZIP, since a tool for converting extensions to the .appx format is not publicly available (yet).
 
