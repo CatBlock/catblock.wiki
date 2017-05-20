@@ -25,10 +25,10 @@ As before, we'll have our terminal in the root of the repository, and we'll run 
 The development environment will be created as a folder with name `catblock_chrome` in the root of the project directory.
 
 ### Arguments
-This script accepts 3 arguments:
+This script accepts 4 arguments:
 
 - `-b`, `--browser` (required)
-  * Specifies which browser you want built. Can be one of `chrome`, `firefox`, `opera` or `edge`
+  * Specifies which browser you want built. Can be one of `chrome`, `firefox`, `opera`, `edge` or `all`
 
 - `-ext`, `--extension` (optional, when -devenv is included; otherwise required)
   * Specifies that we want a packed extension to be generated. Can be one of `browser` or `zip`
